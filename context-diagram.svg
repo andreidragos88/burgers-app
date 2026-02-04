@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1000" height="700" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1000" height="700" fill="#ffffff"/>
+  
+  <!-- Title -->
+  <text x="500" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333333">
+    System Context Diagram: Burger Review Application
+  </text>
+  
+  <!-- User/Person -->
+  <g id="user">
+    <!-- Head -->
+    <circle cx="180" cy="180" r="45" fill="none" stroke="#2d7a3e" stroke-width="3"/>
+    <!-- Body -->
+    <rect x="115" y="230" width="130" height="110" rx="15" fill="none" stroke="#2d7a3e" stroke-width="3"/>
+    <text x="180" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2d7a3e">
+      Restaurant Visitor
+    </text>
+    <text x="180" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666666">
+      [Person]
+    </text>
+    <text x="180" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555555">
+      A person who wants to
+    </text>
+    <text x="180" y="323" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555555">
+      review burgers and find
+    </text>
+    <text x="180" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555555">
+      the best restaurants
+    </text>
+  </g>
+  
+  <!-- Main System -->
+  <g id="main-system">
+    <rect x="380" y="240" width="320" height="140" rx="15" fill="#1168bd" stroke="#0b4884" stroke-width="3"/>
+    <text x="540" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff">
+      Burger Review App
+    </text>
+    <text x="540" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#e0e0e0">
+      [Single Page Application]
+    </text>
+    <text x="540" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+      Allows users to browse burgers,
+    </text>
+    <text x="540" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+      submit reviews with ratings and photos,
+    </text>
+    <text x="540" y="364" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+      and discover top-rated restaurants
+    </text>
+  </g>
+  
+  <!-- Web Browser -->
+  <g id="browser">
+    <rect x="750" y="100" width="180" height="100" rx="12" fill="none" stroke="#666666" stroke-width="2" stroke-dasharray="8,4"/>
+    <text x="840" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">
+      Web Browser
+    </text>
+    <text x="840" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">
+      [Chrome, Firefox, Safari]
+    </text>
+    <text x="840" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555555">
+      Runs the application and
+    </text>
+    <text x="840" y="193" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555555">
+      stores data locally
+    </text>
+  </g>
+  
+  <!-- Burger Backend 1.0 -->
+  <g id="backend">
+    <rect x="380" y="450" width="320" height="140" rx="15" fill="#fd7e14" stroke="#dc6506" stroke-width="3"/>
+    <text x="540" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff">
+      Burger Backend 1.0™
+    </text>
+    <text x="540" y="512" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#f0e0d0">
+      [External System]
+    </text>
+    <text x="540" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+      Microservices providing burger data,
+    </text>
+    <text x="540" y="557" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+      restaurant information, reviews,
+    </text>
+    <text x="540" y="574" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+      and user authentication
+    </text>
+  </g>
+  
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#333333"/>
+    </marker>
+  </defs>
+  
+  <!-- User to System -->
+  <line x1="245" y1="285" x2="380" y2="300" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="312" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333333">
+    Browses burgers,
+  </text>
+  <text x="312" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333333">
+    submits reviews,
+  </text>
+  <text x="312" y="305" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333333">
+    views ratings
+  </text>
+  
+  <!-- System to Browser -->
+  <line x1="700" y1="270" x2="750" y2="170" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="725" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333333">
+    Runs in
+  </text>
+  
+  <!-- Browser to System (data storage) -->
+  <line x1="750" y1="190" x2="700" y2="330" stroke="#333333" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrowhead)"/>
+  <text x="730" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333333">
+    Stores reviews
+  </text>
+  <text x="730" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333333">
+    in localStorage
+  </text>
+  
+  <!-- System to Backend -->
+  <line x1="540" y1="380" x2="540" y2="450" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="575" y="410" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#333333">
+    Makes API calls to
+  </text>
+  <text x="575" y="425" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#333333">
+    [HTTPS/REST]
+  </text>
+
+  <!-- Legend -->
+  <g id="legend" transform="translate(100, 600)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">
+      Key:
+    </text>
+    
+    <!-- Person -->
+    <rect x="0" y="15" width="90" height="40" rx="8" fill="none" stroke="#2d7a3e" stroke-width="2"/>
+    <text x="45" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#333333">
+      Person
+    </text>
+    
+    <!-- System -->
+    <rect x="110" y="15" width="90" height="40" rx="8" fill="#1168bd" stroke="#0b4884" stroke-width="2"/>
+    <text x="155" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+      System
+    </text>
+    
+    <!-- External System -->
+    <rect x="220" y="15" width="110" height="40" rx="8" fill="#fd7e14" stroke="#dc6506" stroke-width="2"/>
+    <text x="275" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+      External System
+    </text>
+    
+    <!-- Container -->
+    <rect x="350" y="15" width="90" height="40" rx="8" fill="none" stroke="#666666" stroke-width="2" stroke-dasharray="8,4"/>
+    <text x="395" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#333333">
+      Container
+    </text>
+  </g>
+  
+  <!-- Footer -->
+  <text x="500" y="680" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#999999">
+    System Context View: Burger Review Application | C4 Model - Level 1
+  </text>
+</svg>

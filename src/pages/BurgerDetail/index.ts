@@ -1,0 +1,1 @@
+export { BurgerDetail } from "./BurgerDetail";

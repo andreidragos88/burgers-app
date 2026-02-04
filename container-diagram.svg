@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1400" height="900" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1400" height="900" fill="#ffffff"/>
+  
+  <!-- Title -->
+  <text x="700" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333333">
+    Container Diagram: Burger Review Application Architecture
+  </text>
+  
+  <!-- User/Person -->
+  <g id="user">
+    <circle cx="120" cy="140" r="35" fill="none" stroke="#2d7a3e" stroke-width="3"/>
+    <rect x="70" y="180" width="100" height="85" rx="12" fill="none" stroke="#2d7a3e" stroke-width="3"/>
+    <text x="120" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2d7a3e">
+      Restaurant
+    </text>
+    <text x="120" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2d7a3e">
+      Visitor
+    </text>
+    <text x="120" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666666">
+      [Person]
+    </text>
+    <text x="120" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555555">
+      Browses and reviews
+    </text>
+  </g>
+  
+  <!-- System Boundary -->
+  <rect x="220" y="80" width="1130" height="650" rx="15" fill="none" stroke="#1168bd" stroke-width="3" stroke-dasharray="12,6"/>
+  <text x="785" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1168bd">
+    Burger Review App [Single Page Application - React + TypeScript]
+  </text>
+  
+  <!-- React Application Container -->
+  <g id="react-app">
+    <rect x="250" y="130" width="480" height="520" rx="12" fill="#1168bd" stroke="#0b4884" stroke-width="2"/>
+    <text x="490" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">
+      React Application
+    </text>
+    <text x="490" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">
+      [Container: React 18.3 + TypeScript SPA]
+    </text>
+    <text x="490" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      Provides UI for browsing burgers and submitting reviews
+    </text>
+    
+    <!-- Page Components -->
+    <rect x="270" y="220" width="210" height="85" rx="8" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="375" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">
+      Page Components
+    </text>
+    <text x="375" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e8f4f8">
+      Login, BurgersList, BurgerDetail
+    </text>
+    <text x="375" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      Route-based pages that compose
+    </text>
+    <text x="375" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      main views and handle page logic
+    </text>
+    
+    <!-- UI Components -->
+    <rect x="500" y="220" width="210" height="85" rx="8" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="605" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">
+      UI Components
+    </text>
+    <text x="605" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e8f4f8">
+      Button, Card, Input, Select, Navbar
+    </text>
+    <text x="605" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      Reusable presentational
+    </text>
+    <text x="605" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      components (Separation of Concerns)
+    </text>
+    
+    <!-- Custom Hooks -->
+    <rect x="270" y="320" width="210" height="85" rx="8" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="375" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">
+      Custom Hooks
+    </text>
+    <text x="375" y="363" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e8f4f8">
+      useAuth, useBurgers, useReviewForm
+    </text>
+    <text x="375" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      Business logic layer - stateful logic
+    </text>
+    <text x="375" y="391" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      separated from presentation
+    </text>
+    
+    <!-- React Router -->
+    <rect x="500" y="320" width="210" height="85" rx="8" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="605" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">
+      React Router
+    </text>
+    <text x="605" y="363" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e8f4f8">
+      /login, /burgers, /burger/:id
+    </text>
+    <text x="605" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      Client-side routing and
+    </text>
+    <text x="605" y="391" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      navigation management
+    </text>
+    
+    <!-- Form Validation -->
+    <rect x="270" y="420" width="210" height="85" rx="8" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="375" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">
+      Form Validation
+    </text>
+    <text x="375" y="463" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e8f4f8">
+      Type guards, field validation
+    </text>
+    <text x="375" y="478" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      Input validation and
+    </text>
+    <text x="375" y="491" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      error handling
+    </text>
+    
+    <!-- Type Definitions -->
+    <rect x="500" y="420" width="210" height="85" rx="8" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="605" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">
+      Type Definitions
+    </text>
+    <text x="605" y="463" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e8f4f8">
+      Burger, Review, User, ReviewFormData
+    </text>
+    <text x="605" y="478" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      TypeScript interfaces for
+    </text>
+    <text x="605" y="491" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      compile-time type safety
+    </text>
+    
+    <!-- Generic Hooks -->
+    <rect x="385" y="520" width="210" height="85" rx="8" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="490" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">
+      Generic Hooks
+    </text>
+    <text x="490" y="563" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e8f4f8">
+      useFetch, useMutation, useInfiniteScroll
+    </text>
+    <text x="490" y="578" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      Reusable hooks for data fetching
+    </text>
+    <text x="490" y="591" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8d8ed">
+      and mutations (High Reusability)
+    </text>
+  </g>
+  
+  <!-- Redux Store -->
+  <g id="redux-store">
+    <rect x="770" y="130" width="260" height="150" rx="12" fill="#1168bd" stroke="#0b4884" stroke-width="2"/>
+    <text x="900" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">
+      Redux Store
+    </text>
+    <text x="900" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">
+      [Container: State Management]
+    </text>
+    <text x="900" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      Global application state
+    </text>
+    
+    <rect x="790" y="215" width="220" height="50" rx="6" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="900" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">
+      Auth Slice
+    </text>
+    <text x="900" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e8f4f8">
+      User authentication state
+    </text>
+  </g>
+  
+  <!-- Service Layer -->
+  <g id="service-layer">
+    <rect x="770" y="310" width="260" height="180" rx="12" fill="#1168bd" stroke="#0b4884" stroke-width="2"/>
+    <text x="900" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">
+      Service Layer
+    </text>
+    <text x="900" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">
+      [Container: Data Access Layer]
+    </text>
+    <text x="900" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      Abstracts backend API calls
+    </text>
+    
+    <rect x="790" y="395" width="220" height="35" rx="6" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="900" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      authService, burgersService
+    </text>
+    
+    <rect x="790" y="440" width="220" height="35" rx="6" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="1.5"/>
+    <text x="900" y="463" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      reviewsService
+    </text>
+  </g>
+  
+  <!-- localStorage -->
+  <g id="localstorage">
+    <ellipse cx="900" cy="580" rx="130" ry="60" fill="#1168bd" stroke="#0b4884" stroke-width="2"/>
+    <text x="900" y="565" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">
+      localStorage
+    </text>
+    <text x="900" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">
+      [Data Store]
+    </text>
+    <text x="900" y="607" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      Persists reviews
+    </text>
+  </g>
+  
+  <!-- Burger Backend 1.0 -->
+  <g id="backend">
+    <rect x="1070" y="310" width="240" height="180" rx="12" fill="#fd7e14" stroke="#dc6506" stroke-width="2"/>
+    <text x="1190" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">
+      Burger Backend 1.0™
+    </text>
+    <text x="1190" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#f0e0d0">
+      [External System: Microservices]
+    </text>
+    <text x="1190" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      Provides REST APIs for:
+    </text>
+    <text x="1190" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      • Burger data
+    </text>
+    <text x="1190" y="432" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      • Restaurant information
+    </text>
+    <text x="1190" y="449" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      • Reviews management
+    </text>
+    <text x="1190" y="466" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">
+      • User authentication
+    </text>
+  </g>
+  
+  <!-- Arrows -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#333333"/>
+    </marker>
+  </defs>
+  
+  <!-- User to React App -->
+  <line x1="170" y1="220" x2="250" y2="290" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="210" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">Uses</text>
+  
+  <!-- React to Redux -->
+  <line x1="730" y1="240" x2="770" y2="205" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="750" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">Reads/writes</text>
+  <text x="750" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">state</text>
+  
+  <!-- React to Services -->
+  <line x1="730" y1="400" x2="770" y2="400" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="750" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">Calls via</text>
+  <text x="750" y="403" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">hooks</text>
+  
+  <!-- Services to localStorage -->
+  <line x1="900" y1="490" x2="900" y2="520" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="940" y="507" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#333333">Reads/writes</text>
+  
+  <!-- Services to Backend -->
+  <line x1="1030" y1="400" x2="1070" y2="400" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="1050" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">Makes API</text>
+  <text x="1050" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">calls to</text>
+  <text x="1050" y="411" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">[HTTPS/REST]</text>
+  
+  <!-- Legend -->
+  <g id="legend" transform="translate(50, 750)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333333">
+      Key:
+    </text>
+    
+    <rect x="0" y="15" width="90" height="35" rx="6" fill="none" stroke="#2d7a3e" stroke-width="2"/>
+    <text x="45" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333333">Person</text>
+    
+    <rect x="0" y="60" width="90" height="35" rx="6" fill="#1168bd" stroke="#0b4884" stroke-width="2"/>
+    <text x="45" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">Container</text>
+    
+    <rect x="0" y="105" width="90" height="35" rx="6" fill="#4a9fd8" stroke="#2d7a3e" stroke-width="2"/>
+    <text x="45" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">Component</text>
+    
+    <rect x="110" y="15" width="110" height="35" rx="6" fill="#fd7e14" stroke="#dc6506" stroke-width="2"/>
+    <text x="165" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">External System</text>
+    
+    <line x1="110" y1="77" x2="170" y2="77" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="140" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">Uses</text>
+  </g>
+  
+  <!-- Footer -->
+  <text x="700" y="880" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#999999">
+    Container View: Burger Review Application | C4 Model - Level 2 | Demonstrates Separation of Concerns and Reusability
+  </text>
+</svg>
